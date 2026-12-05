@@ -1,0 +1,27 @@
+{
+  "name": "leocpanel",
+  "version": "3.0",
+  "description": "𝖡𝗈𝗍 𝖬𝖺𝗇𝖺𝗀𝖾𝗆𝖾𝗇𝗍 𝖯𝖺𝗇𝖾𝗅",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "node-telegram-bot-api": "^0.64.0",
+    "chalk": "^4.1.2",
+    "axios": "^1.6.2",
+    "ytdl-core": "^4.11.5",
+    "yt-search": "^2.10.4",
+    "qs": "^6.11.2",
+    "qrcode": "^1.5.3",
+    "ssh2": "^1.14.0",
+    "moment-timezone": "^0.5.43",
+    "form-data": "^4.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "author": "leoofficial",
+  "license": "MIT"
+}
